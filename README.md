@@ -47,6 +47,12 @@
 </tr>
 </table>
 
+<p align="center">
+  <a href="https://git-wrapped.com/2026/Games55k">
+    <img alt="@Games55k's GitHub Wrapped 2026" src="https://git-wrapped.com/api/github/wrapped-card?username=Games55k&theme=0" />
+  </a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Games55k/Games55k/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Games55k/Games55k/output/snake.svg" />
